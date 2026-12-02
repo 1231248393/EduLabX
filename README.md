@@ -43,21 +43,6 @@ A practical page may include:
 
 The exact content depends on the experiment and the material implemented in the repository.
 
-### Communication systems learning
-
-The repository includes educational interfaces for communication-system topics such as AM modulation and demodulation, DSB-AM concepts, circuit-design learning, and waveform displays. Individual capabilities depend on the implementation of each experiment.
-
-### MPMC 8051 learning
-
-The MPMC learning area includes educational material and views related to:
-
-- 8051 architecture and functional blocks
-- Registers and memory
-- Instruction execution
-- Arithmetic operations
-- Digital input/output concepts
-
-A visual or educational model should not be assumed to represent a physical trainer board unless the relevant hardware integration is implemented.
 
 ## Technology stack
 
